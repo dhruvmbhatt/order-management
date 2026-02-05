@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; padding: 16px; }
+.container { max-width: 1000px; margin: 0 auto; }
+.columns { display: flex; gap: 20px; }
+.menu, .cart { flex: 1; }
+.menu-item { display: flex; gap: 12px; margin-bottom: 12px; }
+.menu-item img { width: 80px; height: 80px; object-fit: cover; }
+.cart-item { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.checkout { margin-top: 16px; max-width: 360px; }
+.checkout input { display: block; width: 100%; margin-bottom: 8px; }
+.order-status { margin-top: 20px; }
