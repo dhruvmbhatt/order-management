@@ -29,8 +29,6 @@ npm test
 cd frontend
 npm install
 npm run dev
-# tests
-npm test
 ```
 
 ## Notes
